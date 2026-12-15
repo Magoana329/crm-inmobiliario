@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10243b">
+<title>CRM Inmobiliario | Villa del Dique</title>
+<style>
+:root{--navy:#10243b;--navy2:#183653;--gold:#c5a15b;--gold2:#e2c98e;--ink:#263445;--muted:#718096;--bg:#f3f5f8;--white:#fff;--line:#e3e8ee;--green:#23845b;--shadow:0 12px 32px rgba(16,36,59,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.55}button,input,textarea,select{font:inherit}button,.btn{cursor:pointer;border:0;border-radius:8px;padding:11px 16px;font-weight:650;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--navy);color:white}.gold{background:var(--gold);color:#172638}.light{background:#edf1f5;color:var(--navy)}.outline{border:1px solid var(--line);background:white;color:var(--navy)}.danger{background:#fff0ef;color:#a4312c}.small{padding:7px 10px;font-size:.88rem}.wrap{max-width:1180px;margin:auto;padding:0 22px}.topbar{background:var(--navy);color:white;padding:14px 0}.topinner{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--gold2)}.top-actions{display:flex;gap:9px;flex-wrap:wrap}.top-actions button{background:rgba(255,255,255,.12);color:white;border:1px solid rgba(255,255,255,.2)}.hero{background:linear-gradient(120deg,#10243b,#244663);color:white;padding:55px 0 48px}.eyebrow{color:var(--gold2);font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08;margin:12px 0;max-width:760px}.hero p{max-width:720px;color:#dce5ed;font-size:1.08rem}.price{font-size:1.6rem;color:var(--gold2);font-weight:800;margin:20px 0}.hero-cta{display:flex;gap:10px;flex-wrap:wrap}.hero-cta .outline{background:transparent;color:white;border-color:#91a5b8}.section{padding:34px 0}.section-title{font-size:1.55rem;color:var(--navy);margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:19px;box-shadow:0 4px 16px rgba(16,36,59,.035)}.feature strong{display:block;color:var(--navy);font-size:1.35rem}.feature span{color:var(--muted);font-size:.9rem}.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:190px;gap:10px}.photo{background:#e5eaf0;border-radius:12px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;color:#77889a}.photo:first-child{grid-row:span 2}.photo img{width:100%;height:100%;object-fit:cover}.photo .placeholder{padding:20px;text-align:center}.details{display:grid;grid-template-columns:1.3fr .7fr;gap:20px}.pill{display:inline-block;padding:6px 10px;background:#f3f5f8;border-radius:30px;color:#42556a;font-size:.88rem;margin:4px}.contactbox{background:var(--navy);color:white;border-radius:14px;padding:23px}.contactbox h3{margin-top:0}.contactbox p{color:#d3dee8}.social-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.social-row a{background:#fff;color:var(--navy);padding:9px 13px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.9rem}.social-row a:hover{background:var(--gold2)}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-weight:650;color:#35485c;font-size:.92rem}.field input,.field textarea,.field select{width:100%;border:1px solid #d8e0e8;border-radius:8px;padding:11px 12px;background:white;color:var(--ink)}textarea{min-height:100px;resize:vertical}.muted{color:var(--muted);font-size:.9rem}.notice{border-left:4px solid var(--gold);background:#fff9ed;padding:13px 15px;border-radius:7px;color:#66532e;font-size:.9rem}.footer{background:#0d1e31;color:#c8d3df;padding:28px 0;margin-top:35px;font-size:.9rem}.admin{display:none;padding:28px 0 55px}.admin.active{display:block}.public.hidden{display:none}.admin-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}.tab{background:white;border:1px solid var(--line);color:var(--navy)}.tab.active{background:var(--navy);color:white}.panel{display:none}.panel.active{display:block}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat{background:white;padding:17px;border-radius:11px;border:1px solid var(--line)}.stat b{display:block;font-size:1.7rem;color:var(--navy)}.stat span{color:var(--muted);font-size:.88rem}.toolbar{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin:15px 0}.table-wrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:10px}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);font-size:.9rem}th{background:#f6f8fa;color:var(--navy)}.photo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px;margin-top:15px}.photo-item{background:#f5f7f9;border:1px solid var(--line);border-radius:9px;padding:8px}.photo-item img{width:100%;height:105px;object-fit:cover;border-radius:6px}.photo-item .actions{display:flex;gap:4px;flex-wrap:wrap;margin-top:7px}.photo-item button{padding:5px 7px;font-size:.78rem}.checkgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.check{display:flex;align-items:center;gap:8px;background:#f7f9fb;padding:9px;border-radius:7px}.floating-wa{position:fixed;right:20px;bottom:20px;background:#1e9e61;color:white;border-radius:50px;padding:13px 18px;text-decoration:none;font-weight:800;box-shadow:var(--shadow);z-index:5}.empty{padding:24px;text-align:center;color:var(--muted)}.hidden-el{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.details{grid-template-columns:1fr}.gallery{grid-auto-rows:145px}.stats{grid-template-columns:repeat(2,1fr)}.checkgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{padding:0 15px}.topinner{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:14px}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:120px}.photo:first-child{grid-row:span 2}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.stats{gap:8px}.stat{padding:12px}.hero{padding:40px 0}.floating-wa{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="wrap topinner">
+  <div class="brand">CRM <span>INMOBILIARIO</span></div>
+  <div class="top-actions"><button id="adminOpen">Administración</button><button id="publicOpen" class="hidden-el">Ver publicación</button></div>
+ </div>
+</header>
+
+<main id="publicView" class="public">
+ <section class="hero">
+  <div class="wrap">
+   <div class="eyebrow" id="heroLocation">Villa del Dique · Córdoba</div>
+   <h1 id="pubTitle">Tu próximo hogar en Villa del Dique</h1>
+   <p id="pubDescription">Una oportunidad para disfrutar de la tranquilidad y el entorno natural del Valle de Calamuchita.</p>
+   <div class="price" id="pubPrice">Consultar precio</div>
+   <div class="hero-cta"><a class="btn gold" href="#contacto">Consultar por la propiedad</a><button class="btn outline" id="shareMain">Compartir propiedad</button></div>
+  </div>
+ </section>
+ <section class="section">
+  <div class="wrap">
+   <h2 class="section-title">Galería de fotografías</h2>
+   <div class="gallery" id="publicGallery">
+    <div class="photo"><div class="placeholder">Las fotografías de la propiedad aparecerán aquí cuando las cargues desde Administración.</div></div>
+    <div class="photo"></div><div class="photo"></div>
+   </div>
+  </div>
+ </section>
+ <section class="section">
+  <div class="wrap details">
+   <div>
+    <h2 class="section-title">Características de la propiedad</h2>
+    <div class="grid" id="featureGrid">
+     <div class="card feature"><strong>—</strong><span>Dormitorios</span></div><div class="card feature"><strong>—</strong><span>Baños</span></div><div class="card feature"><strong>—</strong><span>Superficie</span></div>
+    </div>
+    <h2 class="section-title" style="margin-top:28px">Descripción y servicios</h2>
+    <p id="pubLongDescription">Completá la información desde el panel de administración.</p>
+    <div id="servicePills"></div>
+    <p class="muted" id="pubAddress"></p>
+    <div id="videoArea"></div>
+   </div>
+   <aside class="contactbox" id="contacto">
+    <h3>¿Querés conocer más?</h3><p>Completá el formulario o comunicate directamente para recibir información sobre esta propiedad.</p>
+    <form id="inquiryForm" class="formgrid">
+     <div class="field full"><label style="color:white">Nombre</label><input name="name" required placeholder="Tu nombre"></div>
+     <div class="field full"><label style="color:white">Teléfono o WhatsApp</label><input name="phone" placeholder="Tu número de contacto"></div>
+     <div class="field full"><label style="color:white">Mensaje</label><textarea name="message" placeholder="Quisiera recibir más información..." required></textarea></div>
+     <div class="field full"><button class="btn gold" type="submit">Enviar consulta</button></div>
+    </form>
+    <div class="social-row" id="publicSocial"></div>
+    <p class="muted" style="color:#b9c7d5">También podés compartir esta publicación con otras personas.</p>
+    <div class="social-row"><button class="btn light small" id="shareWhatsApp">WhatsApp</button><button class="btn light small" id="copyLink">Copiar enlace</button></div>
+   </aside>
+  </div>
+ </section>
+</main>
+
+<main id="adminView" class="admin">
+ <div class="wrap">
+  <div class="admin-head"><div><div class="eyebrow" style="color:#9b7a3d">Panel privado local</div><h1 style="color:var(--navy);margin:4px 0">Administración del CRM</h1><p class="muted">Gestioná la propiedad, tus enlaces sociales y las consultas.</p></div><button class="btn outline" id="backPublic">← Volver a la publicación</button></div>
+  <div class="notice">Esta versión funciona como prototipo en este navegador. Los datos y las fotos se guardan localmente: no se sincronizan con otros dispositivos ni reciben consultas remotas desde Internet. No cargues información sensible.</div>
+  <nav class="tabs">
+   <button class="tab active" data-tab="dashboard">Resumen</button>
+   <button class="tab" data-tab="property">Editar propiedad</button>
+   <button class="tab" data-tab="social">Redes y contacto</button>
+   <button class="tab" data-tab="leads">Consultas</button>
+  </nav>
+  <section class="panel active" id="panel-dashboard">
+   <h2 class="section-title">Resumen general</h2>
+   <div class="stats"><div class="stat"><b id="statLeads">0</b><span>Consultas registradas</span></div><div class="stat"><b id="statPhotos">0</b><span>Fotografías cargadas</span></div><div class="stat"><b id="statSocial">0</b><span>Enlaces configurados</span></div><div class="stat"><b id="statPrice">—</b><span>Precio publicado</span></div></div>
+   <div class="card"><h3 style="color:var(--navy);margin-top:0">Tu publicación</h3><p id="dashboardProperty">Tu próximo hogar en Villa del Dique</p><button class="btn primary" onclick="switchTab('property')">Editar datos de la propiedad</button></div>
+  </section>
+  <section class="panel" id="panel-property">
+   <h2 class="section-title">Editar propiedad</h2>
+   <form id="propertyForm">
+    <div class="card">
+     <h3>Datos generales</h3><div class="formgrid">
+      <div class="field full"><label>Título de publicación</label><input id="pTitle" placeholder="Tu próximo hogar en Villa del Dique"></div>
+      <div class="field full"><label>Descripción breve</label><textarea id="pDescription"></textarea></div>
+      <div class="field full"><label>Descripción completa</label><textarea id="pLongDescription"></textarea></div>
+      <div class="field"><label>Precio</label><input id="pPrice" placeholder="Consultar precio"></div>
+      <div class="field"><label>Moneda</label><select id="pCurrency"><option>USD</option><option>ARS</option><option>Consultar</option></select></div>
+     </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+     <h3>Ubicación</h3><div class="formgrid">
+      <div class="field"><label>Localidad</label><input id="pCity" value="Villa del Dique"></div>
+      <div class="field"><label>Provincia</label><input id="pProvince" value="Córdoba"></div>
+      <div class="field full"><label>Dirección o referencia (opcional)</label><input id="pAddress" placeholder="Podés publicar solo el barrio o una referencia general"></div>
+     </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+     <h3>Características</h3><div class="formgrid">
+      <div class="field"><label>Dormitorios</label><input type="number" min="0" id="pBeds"></div><div class="field"><label>Baños</label><input type="number" min="0" id="pBaths"></div>
+      <div class="field"><label>Ambientes</label><input type="number" min="0" id="pRooms"></div><div class="field"><label>Cochera</label><input id="pGarage" placeholder="Ej. Sí / No / 2 vehículos"></div>
+      <div class="field"><label>Terreno (m²)</label><input id="pLand" type="number" min="0"></div><div class="field"><label>Superficie cubierta (m²)</label><input id="pCovered" type="number" min="0"></div>
+     </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+     <h3>Servicios y espacios</h3><div class="checkgrid" id="serviceChecks"></div>
+     <div class="field" style="margin-top:12px"><label>Otros detalles</label><input id="pExtras" placeholder="Patio, jardín, galería, pileta, etc."></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+     <h3>Fotografías</h3><p class="muted">Elegí imágenes JPG, PNG o WebP. Se reducen automáticamente para ocupar menos espacio. La foto principal se muestra primero.</p>
+     <div class="field"><label>Agregar fotografías desde tu computadora</label><input id="photoInput" type="file" accept="image/*" multiple></div>
+     <div id="photoList" class="photo-list"></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+     <h3>Video de la propiedad</h3><div class="field"><label>Enlace de YouTube (opcional)</label><input id="pVideo" placeholder="https://www.youtube.com/watch?v=..."></div>
+    </div>
+    <div style="margin-top:17px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" type="submit">Guardar cambios</button><button class="btn light" type="button" id="resetProperty">Restablecer formulario</button></div>
+   </form>
+  </section>
+  <section class="panel" id="panel-social">
+   <h2 class="section-title">Redes sociales y contacto</h2>
+   <div class="notice" style="margin-bottom:15px">Ingresá los enlaces completos de tus perfiles personales. Por ejemplo, la dirección que aparece en el navegador al abrir tu perfil. No necesitamos tu contraseña.</div>
+   <form id="socialForm" class="card">
+    <div class="formgrid">
+     <div class="field full"><label>Perfil personal de Facebook</label><input id="sFacebook" type="url" placeholder="https://www.facebook.com/tu.perfil"><span class="muted">Se mostrará un botón para visitar tu perfil.</span></div>
+     <div class="field full"><label>Perfil personal de Instagram</label><input id="sInstagram" type="url" placeholder="https://www.instagram.com/tu.usuario/"><span class="muted">Se mostrará un botón para visitar tu perfil.</span></div>
+     <div class="field full"><label>WhatsApp con código de país</label><input id="sWhatsapp" type="tel" placeholder="5493546XXXXXXXX"><span class="muted">Argentina: 54 + característica + número, sin +, espacios ni guiones. No incluyas el 0 ni el 15.</span></div>
+     <div class="field full"><label>Mensaje inicial de WhatsApp</label><textarea id="sMessage">Hola, estoy interesado en la propiedad en venta en Villa del Dique. Quisiera recibir más información.</textarea></div>
+    </div>
+    <div style="margin-top:16px"><button class="btn primary" type="submit">Guardar redes y contacto</button></div>
+   </form>
+   <div class="card" style="margin-top:15px"><h3>Vista previa de botones</h3><div class="social-row" id="adminSocialPreview"></div></div>
+  </section>
+  <section class="panel" id="panel-leads">
+   <h2 class="section-title">Consultas registradas en este navegador</h2>
+   <div class="toolbar"><input id="leadSearch" placeholder="Buscar por nombre o teléfono" style="max-width:330px;padding:10px;border:1px solid var(--line);border-radius:8px"><button class="btn outline" id="exportCsv">Exportar CSV</button></div>
+   <div class="card" style="margin-bottom:14px"><h3>Agregar consulta manual</h3><form id="manualLead" class="formgrid">
+    <div class="field"><label>Nombre</label><input name="name" required></div><div class="field"><label>Teléfono</label><input name="phone"></div><div class="field full"><label>Mensaje</label><textarea name="message"></textarea></div><div class="field full"><button class="btn primary">Guardar consulta</button></div>
+   </form></div>
+   <div class="table-wrap"><table><thead><tr><th>Fecha</th><th>Nombre</th><th>Contacto</th><th>Mensaje</th><th>Acciones</th></tr></thead><tbody id="leadRows"></tbody></table></div>
+  </section>
+ </div>
+</main>
+<footer class="footer"><div class="wrap">CRM INMOBILIARIO · Villa del Dique, Valle de Calamuchita · Córdoba</div></footer>
+<a class="floating-wa hidden-el" id="floatingWhatsApp" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+const KEY='crm_inmobiliario_v3_data';
+const services=['Agua corriente','Electricidad','Gas natural','Gas envasado','Internet','Alumbrado público','Cloacas','Patio','Jardín','Galería','Pileta'];
+const defaults={title:'Tu próximo hogar en Villa del Dique',description:'Una oportunidad para disfrutar de la tranquilidad y el entorno natural del Valle de Calamuchita.',longDescription:'Completá la descripción de la casa desde el panel de administración.',price:'',currency:'Consultar',city:'Villa del Dique',province:'Córdoba',address:'',beds:'',baths:'',rooms:'',garage:'',land:'',covered:'',extras:'',video:'',services:[],photos:[],social:{facebook:'',instagram:'',whatsapp:'',message:'Hola, estoy interesado en la propiedad en venta en Villa del Dique. Quisiera recibir más información.'},leads:[]};
+let data=load();
+function load(){try{return {...structuredClone(defaults),...JSON.parse(localStorage.getItem(KEY)||'{}'),social:{...defaults.social,...(JSON.parse(localStorage.getItem(KEY)||'{}').social||{})}}}catch(e){return structuredClone(defaults)}}
+function save(){localStorage.setItem(KEY,JSON.stringify(data));}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function waLink(){let n=(data.social.whatsapp||'').replace(/\D/g,'');return n?'https://wa.me/'+n+'?text='+encodeURIComponent(data.social.message||defaults.social.message):''}
+function validUrl(v){try{let u=new URL(v);return ['http:','https:'].includes(u.protocol)?u.href:''}catch(e){return ''}}
+function render(){
+ document.getElementById('pubTitle').textContent=data.title||defaults.title;document.getElementById('pubDescription').textContent=data.description||'';document.getElementById('pubLongDescription').textContent=data.longDescription||'';
+ document.getElementById('heroLocation').textContent=[data.city,data.province].filter(Boolean).join(' · ');document.getElementById('pubPrice').textContent=data.price?`${data.currency==='Consultar'?'':data.currency+' '}${data.price}`:'Consultar precio';
+ document.getElementById('pubAddress').textContent=data.address?'Ubicación: '+data.address:'';
+ const vals=[[data.beds,'Dormitorios'],[data.baths,'Baños'],[data.rooms,'Ambientes'],[data.garage||'—','Cochera'],[data.land?data.land+' m²':'—','Terreno'],[data.covered?data.covered+' m²':'—','Superficie cubierta']];
+ document.getElementById('featureGrid').innerHTML=vals.map(([v,l])=>`<div class="card feature"><strong>${esc(v||'—')}</strong><span>${l}</span></div>`).join('');
+ document.getElementById('servicePills').innerHTML=[...(data.services||[]),data.extras].filter(Boolean).map(x=>`<span class="pill">${esc(x)}</span>`).join('');
+ let gal=document.getElementById('publicGallery');if(data.photos.length){gal.innerHTML=data.photos.slice(0,5).map((p,i)=>`<div class="photo"><img src="${p.src}" alt="Fotografía ${i+1} de la propiedad"></div>`).join('')}else{gal.innerHTML='<div class="photo"><div class="placeholder">Las fotografías de la propiedad aparecerán aquí cuando las cargues desde Administración.</div></div><div class="photo"></div><div class="photo"></div>'}
+ let v=validUrl(data.video);document.getElementById('videoArea').innerHTML=v?`<p><a class="btn outline" href="${esc(v)}" target="_blank" rel="noopener">▶ Ver video de la propiedad</a></p>`:'';
+ let social='';if(validUrl(data.social.facebook))social+=`<a href="${esc(validUrl(data.social.facebook))}" target="_blank" rel="noopener">Facebook</a>`;if(validUrl(data.social.instagram))social+=`<a href="${esc(validUrl(data.social.instagram))}" target="_blank" rel="noopener">Instagram</a>`;if(waLink())social+=`<a href="${esc(waLink())}" target="_blank" rel="noopener">WhatsApp</a>`;document.getElementById('publicSocial').innerHTML=social;
+ const f=document.getElementById('floatingWhatsApp');if(waLink()){f.href=waLink();f.classList.remove('hidden-el')}else f.classList.add('hidden-el');
+ document.getElementById('dashboardProperty').textContent=data.title;document.getElementById('statLeads').textContent=data.leads.length;document.getElementById('statPhotos').textContent=data.photos.length;document.getElementById('statSocial').textContent=[data.social.facebook,data.social.instagram,data.social.whatsapp].filter(Boolean).length;document.getElementById('statPrice').textContent=data.price||'—';
+ renderLeads();renderPhotos();renderSocialPreview();
+}
+function switchTab(name){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+name));}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
+function showAdmin(){document.getElementById('publicView').classList.add('hidden');document.getElementById('adminView').classList.add('active');document.getElementById('adminOpen').classList.add('hidden-el');document.getElementById('publicOpen').classList.remove('hidden-el');fillForms();window.scrollTo(0,0)}
+function showPublic(){document.getElementById('adminView').classList.remove('active');document.getElementById('publicView').classList.remove('hidden');document.getElementById('adminOpen').classList.remove('hidden-el');document.getElementById('publicOpen').classList.add('hidden-el');render();window.scrollTo(0,0)}
+document.getElementById('adminOpen').onclick=showAdmin;document.getElementById('backPublic').onclick=showPublic;document.getElementById('publicOpen').onclick=showPublic;
+function fillForms(){
+ const map={pTitle:'title',pDescription:'description',pLongDescription:'longDescription',pPrice:'price',pCurrency:'currency',pCity:'city',pProvince:'province',pAddress:'address',pBeds:'beds',pBaths:'baths',pRooms:'rooms',pGarage:'garage',pLand:'land',pCovered:'covered',pExtras:'extras',pVideo:'video'};
+ Object.entries(map).forEach(([id,k])=>document.getElementById(id).value=data[k]??'');
+ document.getElementById('serviceChecks').innerHTML=services.map(s=>`<label class="check"><input type="checkbox" value="${esc(s)}" ${data.services.includes(s)?'checked':''}> ${esc(s)}</label>`).join('');
+ document.getElementById('sFacebook').value=data.social.facebook;document.getElementById('sInstagram').value=data.social.instagram;document.getElementById('sWhatsapp').value=data.social.whatsapp;document.getElementById('sMessage').value=data.social.message;
+ renderPhotos();renderSocialPreview();
+}
+document.getElementById('propertyForm').addEventListener('submit',e=>{e.preventDefault();const map={pTitle:'title',pDescription:'description',pLongDescription:'longDescription',pPrice:'price',pCurrency:'currency',pCity:'city',pProvince:'province',pAddress:'address',pBeds:'beds',pBaths:'baths',pRooms:'rooms',pGarage:'garage',pLand:'land',pCovered:'covered',pExtras:'extras',pVideo:'video'};Object.entries(map).forEach(([id,k])=>data[k]=document.getElementById(id).value.trim());data.services=[...document.querySelectorAll('#serviceChecks input:checked')].map(x=>x.value);save();render();alert('Los datos de la propiedad se guardaron en este navegador.');});
+document.getElementById('resetProperty').onclick=()=>{if(confirm('¿Restablecer los campos del formulario a los datos guardados?'))fillForms()};
+document.getElementById('socialForm').addEventListener('submit',e=>{e.preventDefault();data.social={facebook:document.getElementById('sFacebook').value.trim(),instagram:document.getElementById('sInstagram').value.trim(),whatsapp:document.getElementById('sWhatsapp').value.replace(/\D/g,''),message:document.getElementById('sMessage').value.trim()};save();render();renderSocialPreview();alert('Los enlaces y el contacto se guardaron.');});
+function renderSocialPreview(){let h='';if(validUrl(data.social.facebook))h+=`<a href="${esc(validUrl(data.social.facebook))}" target="_blank">Facebook</a>`;if(validUrl(data.social.instagram))h+=`<a href="${esc(validUrl(data.social.instagram))}" target="_blank">Instagram</a>`;if(waLink())h+=`<a href="${esc(waLink())}" target="_blank">WhatsApp</a>`;document.getElementById('adminSocialPreview').innerHTML=h||'<span class="muted">Todavía no configuraste enlaces.</span>'}
+async function compressImage(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{const max=1500,scale=Math.min(1,max/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext('2d').drawImage(img,0,0,c.width,c.height);resolve(c.toDataURL('image/jpeg',.78))};img.onerror=reject;img.src=reader.result};reader.onerror=reject;reader.readAsDataURL(file)})}
+document.getElementById('photoInput').addEventListener('change',async e=>{const files=[...e.target.files];for(const file of files){if(!file.type.startsWith('image/'))continue;try{const src=await compressImage(file);if(data.photos.length>=12){alert('La versión de prueba admite hasta 12 fotografías.');break}data.photos.push({src,name:file.name});save();renderPhotos()}catch(err){alert('No se pudo procesar '+file.name)}}e.target.value='';});
+function renderPhotos(){const el=document.getElementById('photoList');if(!el)return;el.innerHTML=data.photos.length?data.photos.map((p,i)=>`<div class="photo-item"><img src="${p.src}" alt=""><div class="muted">${i===0?'★ Foto principal':`Foto ${i+1}`}</div><div class="actions">${i>0?`<button class="btn light" onclick="movePhoto(${i},-1)">←</button>`:''}${i<data.photos.length-1?`<button class="btn light" onclick="movePhoto(${i},1)">→</button>`:''}<button class="btn danger" onclick="deletePhoto(${i})">Eliminar</button></div></div>`).join(''):'<div class="empty">Todavía no cargaste fotografías.</div>'}
+function movePhoto(i,d){const j=i+d;if(j<0||j>=data.photos.length)return;[data.photos[i],data.photos[j]]=[data.photos[j],data.photos[i]];save();renderPhotos();render()}
+function deletePhoto(i){if(confirm('¿Eliminar esta fotografía?')){data.photos.splice(i,1);save();renderPhotos();render()}}
+function renderLeads(){const q=(document.getElementById('leadSearch')?.value||'').toLowerCase();const rows=data.leads.filter(x=>(x.name+x.phone+x.message).toLowerCase().includes(q));document.getElementById('leadRows').innerHTML=rows.length?rows.map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.name)}</td><td>${esc(x.phone)}</td><td>${esc(x.message)}</td><td><button class="btn danger small" onclick="deleteLead('${x.id}')">Eliminar</button></td></tr>`).join(''):'<tr><td colspan="5" class="empty">No hay consultas registradas en este navegador.</td></tr>'}
+document.getElementById('leadSearch').addEventListener('input',renderLeads);
+function addLead(obj){data.leads.unshift({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),date:new Date().toLocaleString('es-AR'),...obj});save();render()}
+document.getElementById('inquiryForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const lead={name:f.get('name'),phone:f.get('phone'),message:f.get('message')};addLead(lead);e.target.reset();if(waLink()){const msg=`Hola, soy ${lead.name}. ${lead.message} Mi teléfono: ${lead.phone||'No informado'}`;window.open('https://wa.me/'+data.social.whatsapp+'?text='+encodeURIComponent(msg),'_blank')}else alert('La consulta quedó guardada solamente en este navegador de prueba. Para recibir consultas reales desde Internet hay que conectar una base de datos online.');});
+document.getElementById('manualLead').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);addLead({name:f.get('name'),phone:f.get('phone'),message:f.get('message')});e.target.reset()});
+function deleteLead(id){if(confirm('¿Eliminar esta consulta?')){data.leads=data.leads.filter(x=>x.id!==id);save();renderLeads();render()}}
+document.getElementById('exportCsv').onclick=()=>{const rows=[['Fecha','Nombre','Teléfono','Mensaje'],...data.leads.map(x=>[x.date,x.name,x.phone,x.message])];const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='consultas_crm_inmobiliario.csv';a.click();URL.revokeObjectURL(a.href)};
+function shareUrl(){return location.href.split('#')[0]}
+async function copy(){try{await navigator.clipboard.writeText(shareUrl());alert('Enlace copiado. Cuando el CRM esté publicado en Internet, este será el enlace para compartir.')}catch(e){prompt('Copiá este enlace:',shareUrl())}}
+document.getElementById('copyLink').onclick=copy;
+document.getElementById('shareMain').onclick=async()=>{if(navigator.share){try{await navigator.share({title:data.title,text:data.description,url:shareUrl()})}catch(e){}}else copy()};
+document.getElementById('shareWhatsApp').onclick=()=>{const url='https://wa.me/?text='+encodeURIComponent(data.title+' - '+data.description+' '+shareUrl());window.open(url,'_blank','noopener')};
+render();
+</script>
+</body>
+</html>
